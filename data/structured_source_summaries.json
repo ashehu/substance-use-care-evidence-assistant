@@ -1,0 +1,315 @@
+[
+  {
+    "source_id": "CDC_OUD_TREATING_2024",
+    "topics": ["oud treatment", "moud", "buprenorphine", "methadone", "naltrexone", "opioid use disorder"],
+    "settings": ["primary care", "hospital", "emergency department", "general outpatient care"],
+    "question_keywords": ["fentanyl", "opioid use disorder", "oud", "buprenorphine", "methadone", "naltrexone", "detox", "withdrawal", "start treatment", "medication treatment"],
+    "summary": "CDC states that medication treatment for opioid use disorder is associated with reduced overdose risk and overall mortality. Clinicians should offer or arrange evidence-based treatment with buprenorphine, methadone, or naltrexone, and detoxification alone is not recommended.",
+    "action_points": [
+      "Offer or arrange medication treatment when opioid use disorder is identified instead of relying on detoxification alone.",
+      "Consider buprenorphine, methadone, or naltrexone based on the care setting and patient needs.",
+      "If you cannot provide treatment directly, arrange prompt linkage to a clinician or program that can."
+    ],
+    "language_points": [
+      "Frame opioid use disorder as a treatable medical condition and discuss treatment options collaboratively."
+    ],
+    "harm_reduction_points": [
+      "Pair treatment planning with overdose prevention and naloxone access when risk is present."
+    ],
+    "escalation_points": [
+      "Escalate urgently for overdose, severe sedation, respiratory compromise, or acute psychiatric instability."
+    ],
+    "scope_notes": "Good anchor source for clinician-facing OUD treatment basics, but medication-specific dosing and induction details still require the full source documents and local protocols."
+  },
+  {
+    "source_id": "SAMHSA_TIP63_2021",
+    "topics": ["oud treatment", "moud", "buprenorphine", "methadone", "naltrexone", "recovery supports"],
+    "settings": ["primary care", "hospital", "emergency department", "behavioral health", "general outpatient care"],
+    "question_keywords": ["oud", "opioid use disorder", "moud", "buprenorphine", "methadone", "naltrexone", "recovery support", "medication", "fentanyl", "daily fentanyl use", "help today"],
+    "summary": "SAMHSA TIP 63 reviews the three FDA-approved medications for opioid use disorder, methadone, buprenorphine, and naltrexone, along with the other strategies and services needed to support recovery.",
+    "action_points": [
+      "Use one of the FDA-approved medications for opioid use disorder when clinically appropriate.",
+      "Build ongoing follow-up and recovery-supportive services around medication treatment.",
+      "Use the full TIP when creating medication-specific workflows, protocols, or detailed clinical pathways."
+    ],
+    "language_points": [
+      "Discuss medication treatment as part of long-term recovery support rather than as a sign of treatment failure."
+    ],
+    "harm_reduction_points": [
+      "Keep overdose prevention and recovery support linked to medication treatment planning."
+    ],
+    "escalation_points": [
+      "Use a higher-acuity evaluation path when there is overdose risk, severe withdrawal, or major medical or psychiatric comorbidity."
+    ],
+    "scope_notes": "Foundational national OUD guidance. Best used as a backbone source rather than as a substitute for local medication protocols."
+  },
+  {
+    "source_id": "SAMHSA_BUPE_PRIMARY_CARE_2021",
+    "topics": ["buprenorphine", "primary care implementation", "oud treatment", "workflow"],
+    "settings": ["primary care", "general outpatient care"],
+    "question_keywords": ["buprenorphine", "suboxone", "primary care", "office-based", "workflow", "same-day", "implementation", "fentanyl", "help today"],
+    "summary": "SAMHSA's primary care buprenorphine resource focuses on how practices can implement opioid use disorder treatment using buprenorphine, including common barriers and practical, step-by-step tactics.",
+    "action_points": [
+      "Build primary care workflows that allow buprenorphine treatment instead of defaulting every patient to specialty-only care.",
+      "Plan low-barrier intake, follow-up, and referral processes before launch.",
+      "Use team-based roles so clinical, administrative, and follow-up tasks do not fall on one clinician alone."
+    ],
+    "language_points": [
+      "Normalize buprenorphine as a primary care treatment option rather than a specialty exception."
+    ],
+    "harm_reduction_points": [
+      "Use rapid follow-up, overdose education, and referral support to keep patients engaged after the first visit."
+    ],
+    "escalation_points": [
+      "Escalate or refer when the patient needs a level of monitoring or service your practice cannot safely provide."
+    ],
+    "scope_notes": "Best for outpatient implementation questions and same-day operational planning in primary care."
+  },
+  {
+    "source_id": "CDC_NALOXONE_TOOLKIT_2024",
+    "topics": ["naloxone", "overdose prevention", "patient education", "communication"],
+    "settings": ["primary care", "hospital", "emergency department", "pharmacy", "general outpatient care"],
+    "question_keywords": ["naloxone", "overdose prevention", "offer naloxone", "opioid overdose", "caregiver", "family", "conversation starter"],
+    "summary": "CDC's naloxone toolkit is designed to help clinicians offer naloxone, discuss overdose risk, and use practical conversation tools and quick references in routine care.",
+    "action_points": [
+      "Offer or prescribe naloxone to patients at risk for opioid overdose and to people likely to witness an overdose.",
+      "Teach patients and support people how to recognize an overdose and respond quickly.",
+      "Use routine workflows so naloxone offering is normalized rather than reserved for only the highest-risk encounters."
+    ],
+    "language_points": [
+      "Present naloxone as a standard safety tool, not as an accusation or prediction of bad behavior."
+    ],
+    "harm_reduction_points": [
+      "Encourage patients and families to carry naloxone and know how to use it."
+    ],
+    "escalation_points": [
+      "Treat suspected overdose as a medical emergency and activate local emergency response pathways."
+    ],
+    "scope_notes": "Strong practical source for naloxone conversations and routine safety workflows."
+  },
+  {
+    "source_id": "SAMHSA_OVERDOSE_TOOLKIT_2025",
+    "topics": ["overdose prevention", "overdose response", "naloxone", "harm reduction", "post-overdose care"],
+    "settings": ["primary care", "hospital", "emergency department", "community care", "general outpatient care"],
+    "question_keywords": ["overdose", "naloxone", "post overdose", "revived", "nonfatal overdose", "response", "risk reduction", "stay safer", "reduce risk"],
+    "summary": "SAMHSA's Overdose Prevention and Response Toolkit emphasizes using naloxone even when the exact drug exposure is uncertain, combining overdose response with treatment linkage, and using practical overdose prevention tools.",
+    "action_points": [
+      "Use naloxone in suspected overdose situations even if you are not certain which drugs were involved.",
+      "Link overdose response to treatment referral and ongoing care rather than stopping at emergency stabilization.",
+      "Share concrete treatment and crisis resources so the patient leaves with actionable next steps."
+    ],
+    "language_points": [
+      "Keep the focus on immediate safety and future risk reduction rather than blame."
+    ],
+    "harm_reduction_points": [
+      "Discuss naloxone, safer-use strategies, and drug-checking tools where available and legal.",
+      "Use overdose encounters as opportunities to reconnect patients with treatment and support services."
+    ],
+    "escalation_points": [
+      "Call 911 or activate emergency response for unresponsiveness, respiratory depression, or suspected overdose."
+    ],
+    "scope_notes": "Useful for post-overdose counseling and care-transition planning. Local protocols still matter for discharge and referral workflows."
+  },
+  {
+    "source_id": "SAMHSA_HARM_REDUCTION_FRAMEWORK_2024",
+    "topics": ["harm reduction", "engagement", "low-barrier care", "non-abstinence", "patient-centered care"],
+    "settings": ["primary care", "hospital", "emergency department", "behavioral health", "community care", "general outpatient care"],
+    "question_keywords": ["harm reduction", "not ready", "not ready for abstinence", "reduce risk", "safer use", "meet people where they are", "engagement"],
+    "summary": "SAMHSA describes harm reduction as an evidence-based approach that is critical to engaging people who use drugs, preventing overdose and infectious disease, improving wellbeing, and offering low-barrier paths into care.",
+    "action_points": [
+      "Keep care available even when abstinence is not the patient's immediate goal.",
+      "Use practical, low-barrier strategies that lower overdose, infection, and other health risks.",
+      "Treat harm reduction as part of the care continuum rather than as separate from treatment."
+    ],
+    "language_points": [
+      "Center autonomy, kindness, and lived experience when discussing options with patients."
+    ],
+    "harm_reduction_points": [
+      "Connect patients to naloxone, safer-use counseling, wound care, syringe services, treatment, and mental health support as relevant."
+    ],
+    "escalation_points": [
+      "Escalate if the patient has an acute medical emergency, severe psychiatric symptoms, or rapidly worsening infection."
+    ],
+    "scope_notes": "Best for framing care when a patient is ambivalent, using actively, or has been poorly engaged by abstinence-only approaches."
+  },
+  {
+    "source_id": "CDC_SSP_2024",
+    "topics": ["syringe services", "harm reduction", "infection prevention", "treatment linkage", "wound care"],
+    "settings": ["primary care", "emergency department", "community care", "public health", "general outpatient care"],
+    "question_keywords": ["syringe services", "needle exchange", "ssp", "injection", "wound care", "sterile supplies", "safe disposal", "safer use", "harm reduction"],
+    "summary": "CDC describes syringe services programs as community-based programs that provide sterile supplies, safe disposal, overdose education, naloxone distribution, wound care, infectious disease services, and referral to treatment.",
+    "action_points": [
+      "Refer patients to syringe services programs where they are available and legal.",
+      "Use syringe services programs as a bridge to wound care, infectious disease prevention, naloxone access, and treatment referral.",
+      "Explain that these programs support health and can increase entry into substance use treatment."
+    ],
+    "language_points": [
+      "Present syringe services as a health and safety resource, not as approval of drug use."
+    ],
+    "harm_reduction_points": [
+      "Encourage sterile equipment use, safe disposal, overdose education, and attention to wounds or skin infections."
+    ],
+    "escalation_points": [
+      "Escalate for severe wound infection, systemic illness, or other injection-related emergencies."
+    ],
+    "scope_notes": "Availability and legality vary by state and locality, so pair referrals with local resource knowledge."
+  },
+  {
+    "source_id": "CDC_XYLAZINE_OVERVIEW_2024",
+    "topics": ["xylazine", "drug supply", "overdose", "wounds", "harm reduction"],
+    "settings": ["primary care", "hospital", "emergency department", "urgent care", "general outpatient care"],
+    "question_keywords": ["xylazine", "tranq", "wound", "sedation", "skin lesion", "fentanyl mixed", "rescue breaths"],
+    "summary": "CDC explains that xylazine is a non-opioid sedative increasingly found in the illegal drug supply, often with fentanyl. It can slow breathing, lower blood pressure, slow heart rate, and contribute to infected wounds. Naloxone should still be given in suspected overdose because opioids are often involved.",
+    "action_points": [
+      "Consider xylazine exposure when opioid or stimulant use is accompanied by prolonged sedation, slowed breathing, low blood pressure, slow heart rate, or unusual wounds.",
+      "Give naloxone in suspected overdose and call 911 even though naloxone does not reverse xylazine itself.",
+      "Arrange wound assessment and follow-up because skin wounds can worsen quickly."
+    ],
+    "language_points": [
+      "Avoid assuming patients knowingly sought xylazine exposure; focus on the changing drug supply and current risk."
+    ],
+    "harm_reduction_points": [
+      "Discuss rescue breaths, recovery position, safer injection practices, sterile equipment, and drug-checking tools where available.",
+      "Encourage early care for wounds and infections."
+    ],
+    "escalation_points": [
+      "Escalate for overdose, breathing problems, severe wound infection, systemic illness, or rapidly worsening skin findings."
+    ],
+    "scope_notes": "Useful for frontline recognition and counseling. Not a substitute for full toxicology or wound-management protocols."
+  },
+  {
+    "source_id": "CDC_XYLAZINE_FACT_SHEET_2024",
+    "topics": ["xylazine", "clinical management", "supportive care", "post-overdose care", "wounds"],
+    "settings": ["hospital", "emergency department", "urgent care", "primary care"],
+    "question_keywords": ["xylazine management", "poison control", "airway", "oxygen", "supportive care", "post overdose protocol", "xylazine wounds"],
+    "summary": "CDC's xylazine clinical fact sheet emphasizes that there is no approved reversal agent for xylazine, supportive care is central, clinicians should still give naloxone in suspected opioid overdose, and wound care plus treatment referral are important after overdose or identified risk.",
+    "action_points": [
+      "Provide supportive and symptomatic care, including airway support, oxygen, and hemodynamic support when needed.",
+      "Use naloxone for suspected opioid overdose and explain that xylazine effects may continue after naloxone.",
+      "Consider consulting toxicology, addiction medicine, or Poison Control for management help."
+    ],
+    "language_points": [
+      "Initiate patient conversations about the changing drug supply without implying intentional contamination-seeking."
+    ],
+    "harm_reduction_points": [
+      "Encourage patients not to use alone, to carry naloxone, and to seek medical care early for skin wounds.",
+      "Facilitate referral to substance use treatment, wound care, and recovery support."
+    ],
+    "escalation_points": [
+      "Escalate immediately for airway compromise, hemodynamic instability, severe withdrawal, or serious wound complications."
+    ],
+    "scope_notes": "Best for ED, hospital, and urgent-care style questions about suspected xylazine exposure."
+  },
+  {
+    "source_id": "ASAM_AAAP_STUD_2024",
+    "topics": ["stimulant use disorder", "stimulant intoxication", "stimulant withdrawal", "psychiatric symptoms", "harm reduction"],
+    "settings": ["behavioral health", "psychiatry", "hospital", "emergency department", "primary care"],
+    "question_keywords": ["stimulant", "methamphetamine", "meth", "cocaine", "psychosis", "paranoia", "agitation", "withdrawal", "contingency management"],
+    "summary": "The ASAM and AAAP stimulant use disorder guideline covers prevention, treatment, recovery support, stimulant intoxication, stimulant withdrawal, harm reduction, behavioral treatments, and medication-management considerations for stimulant use disorder.",
+    "action_points": [
+      "Assess for stimulant intoxication, withdrawal, and co-occurring psychiatric symptoms rather than addressing stimulant use in isolation.",
+      "Use evidence-based behavioral treatment approaches and the harm reduction strategies highlighted by the guideline.",
+      "Screen for medical complications such as cardiac, infectious, dental, nutritional, and psychiatric harms."
+    ],
+    "language_points": [
+      "Use person-centered discussions that acknowledge the overlap between stimulant use, psychiatric symptoms, and social instability."
+    ],
+    "harm_reduction_points": [
+      "Discuss safer-use strategies and the possibility of fentanyl contamination or other components in the drug supply."
+    ],
+    "escalation_points": [
+      "Escalate for chest pain, severe agitation, suicidality, psychosis, or inability to care for self."
+    ],
+    "scope_notes": "Important source when stimulant use disorder is mixed with psychiatric, medical, or polysubstance concerns."
+  },
+  {
+    "source_id": "SAMHSA_TIP42_2020",
+    "topics": ["co-occurring disorders", "integrated care", "screening", "assessment", "mental health", "substance use"],
+    "settings": ["behavioral health", "psychiatry", "hospital", "primary care", "general outpatient care"],
+    "question_keywords": ["co-occurring", "dual diagnosis", "mental health", "substance use", "depression", "anxiety", "trauma", "integrated care", "assessment"],
+    "summary": "SAMHSA TIP 42 provides updated guidance on screening, assessment, diagnosis, and management of co-occurring mental and substance use disorders, with an emphasis on coherent, stepwise clinical approaches.",
+    "action_points": [
+      "Screen for substance use and mental health conditions on both sides of care rather than assuming one service will handle the other.",
+      "Use an integrated, stepwise approach to assessment and treatment planning.",
+      "Coordinate treatment so patients are not forced to complete one care lane before accessing the other."
+    ],
+    "language_points": [
+      "Describe presentations as co-occurring and interconnected rather than as competing priorities."
+    ],
+    "harm_reduction_points": [
+      "Keep patients engaged in care even when diagnostic clarity or readiness for change is still evolving."
+    ],
+    "escalation_points": [
+      "Escalate for suicidality, severe intoxication or withdrawal, acute psychosis, or other urgent safety concerns."
+    ],
+    "scope_notes": "Core source for dual-diagnosis assessment and integrated care planning."
+  },
+  {
+    "source_id": "SAMHSA_COD_ISSUE_BRIEF_2024",
+    "topics": ["co-occurring disorders", "integrated care", "barriers", "systems coordination"],
+    "settings": ["behavioral health", "psychiatry", "hospital", "primary care", "general outpatient care"],
+    "question_keywords": ["co-occurring", "integrated care", "barriers", "coordination", "dual diagnosis", "mental health", "substance use"],
+    "summary": "SAMHSA's 2024 issue brief highlights how common co-occurring disorders are, the negative outcomes that occur without evidence-based integrated care, and common barriers and solutions for coordinated treatment.",
+    "action_points": [
+      "Expect care barriers and plan coordination early when mental health and substance use needs are both present.",
+      "Use integrated care approaches because siloed treatment is linked to worse outcomes.",
+      "Make referrals concrete and coordinated rather than sequential or passive."
+    ],
+    "language_points": [
+      "Set expectations that both conditions deserve treatment at the same time."
+    ],
+    "harm_reduction_points": [
+      "Use practical follow-up planning to reduce drop-off between programs or services."
+    ],
+    "escalation_points": [
+      "Escalate when fragmentation of care is creating an immediate safety risk."
+    ],
+    "scope_notes": "Good current companion to TIP 42 for integrated-care messaging and design."
+  },
+  {
+    "source_id": "CDC_ADDICTION_TOOLKIT_2024",
+    "topics": ["communication", "motivational interviewing", "care coordination", "post-overdose care", "long-term opioid use"],
+    "settings": ["primary care", "hospital", "emergency department", "behavioral health", "general outpatient care"],
+    "question_keywords": ["communication", "motivational interviewing", "stigma", "long-term opioid", "post-surgical", "overdose discussion", "case", "checklist"],
+    "summary": "CDC's Addiction Medicine Toolkit gives clinicians practical checklists, conversation starters, training modules, and case-based tools on treatment considerations, confidentiality, harm reduction, communication, and care coordination.",
+    "action_points": [
+      "Use practical checklists to structure treatment, confidentiality, and harm reduction planning in routine care.",
+      "Use motivational interviewing and empathy-focused conversation tools for overdose and treatment discussions.",
+      "Apply case-based tools to common frontline situations such as post-overdose care or long-term opioid therapy questions."
+    ],
+    "language_points": [
+      "Use empathy, motivational interviewing, and non-stigmatizing language to increase patient engagement."
+    ],
+    "harm_reduction_points": [
+      "Treat harm reduction as a standard part of clinical decision support, not an optional add-on."
+    ],
+    "escalation_points": [
+      "Escalate when communication barriers are masking urgent safety concerns or significant deterioration."
+    ],
+    "scope_notes": "High-value source for clinician-facing communication and workflow support."
+  },
+  {
+    "source_id": "NIDA_WORDS_MATTER_2021",
+    "topics": ["language", "stigma", "documentation", "person-first language", "communication"],
+    "settings": ["all settings"],
+    "question_keywords": ["language", "stigma", "documentation", "charting", "words matter", "clean urine", "dirty urine", "relapse", "abuser", "addict"],
+    "summary": "NIDA's Words Matter materials emphasize that language can increase or reduce stigma and recommend person-first terminology for substance use disorders and addiction-related documentation and conversations.",
+    "action_points": [
+      "Use person-first terms such as patient with opioid use disorder or person with substance use disorder.",
+      "Use clinically descriptive wording for toxicology results, return to use, remission, and recovery.",
+      "Apply the same language standards in charts, handoffs, and patient conversations."
+    ],
+    "language_points": [
+      "Use positive or negative urine drug test instead of clean or dirty urine test.",
+      "Use return to use instead of relapse when that wording fits the clinical context.",
+      "Avoid labels such as addict, abuser, junkie, or substance abuser."
+    ],
+    "harm_reduction_points": [
+      "Language choices affect trust, treatment engagement, and whether patients return for care."
+    ],
+    "escalation_points": [
+      "Escalate to supervisory or team discussion if stigmatizing documentation or communication patterns are undermining care."
+    ],
+    "scope_notes": "Best source for patient-facing and documentation language choices."
+  }
+]
